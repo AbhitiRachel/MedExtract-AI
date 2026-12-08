@@ -1,0 +1,812 @@
+[
+  {
+    "filename": "prescription_001.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Cameron Hayes\nDATE: 22-01-26\n\nRX\n1. Bexafor 10 mg - at night - 2 weeks\n2. Solveta 50 mg - at night - 1 month\n3. Noveril 100 mg - at night - 7 days",
+    "patient_name": "Cameron Hayes",
+    "date": "22-01-26",
+    "medicines": [
+      {
+        "name": "Bexafor",
+        "dosage": "10 mg",
+        "frequency": "at night",
+        "duration": "2 weeks"
+      },
+      {
+        "name": "Solveta",
+        "dosage": "50 mg",
+        "frequency": "at night",
+        "duration": "1 month"
+      },
+      {
+        "name": "Noveril",
+        "dosage": "100 mg",
+        "frequency": "at night",
+        "duration": "7 days"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_002.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Parker Brooks\nDATE: 03-01-25\n\nRX\n1. Cardionex 25 mg - three times daily - 2 weeks\n2. Fenovar 100 mg - twice daily - 3 days\n3. Bexafor 10 mg - once daily - 5 days\n4. Solveta 20 mg - twice daily - 1 month",
+    "patient_name": "Parker Brooks",
+    "date": "03-01-25",
+    "medicines": [
+      {
+        "name": "Cardionex",
+        "dosage": "25 mg",
+        "frequency": "three times daily",
+        "duration": "2 weeks"
+      },
+      {
+        "name": "Fenovar",
+        "dosage": "100 mg",
+        "frequency": "twice daily",
+        "duration": "3 days"
+      },
+      {
+        "name": "Bexafor",
+        "dosage": "10 mg",
+        "frequency": "once daily",
+        "duration": "5 days"
+      },
+      {
+        "name": "Solveta",
+        "dosage": "20 mg",
+        "frequency": "twice daily",
+        "duration": "1 month"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_003.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Avery Parker\nDATE: 09-04-24\n\nRX\n1. Trinova 20 mg - three times daily - 10 days\n2. Fenovar 10 mg - every 8 hours - 7 days\n3. Glimora 100 mg - once daily - 2 weeks",
+    "patient_name": "Avery Parker",
+    "date": "09-04-24",
+    "medicines": [
+      {
+        "name": "Trinova",
+        "dosage": "20 mg",
+        "frequency": "three times daily",
+        "duration": "10 days"
+      },
+      {
+        "name": "Fenovar",
+        "dosage": "10 mg",
+        "frequency": "every 8 hours",
+        "duration": "7 days"
+      },
+      {
+        "name": "Glimora",
+        "dosage": "100 mg",
+        "frequency": "once daily",
+        "duration": "2 weeks"
+      }
+    ],
+    "hard": true
+  },
+  {
+    "filename": "prescription_004.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Taylor Carter\nDATE: 27-12-25\n\nRX\n1. Elaris 10 mg - at night - 10 days\n2. Cardionex 20 mg - three times daily - 5 days\n3. Glimora 25 mg - every 8 hours - 1 month\n4. Dorinex 50 mg - at night - 1 month",
+    "patient_name": "Taylor Carter",
+    "date": "27-12-25",
+    "medicines": [
+      {
+        "name": "Elaris",
+        "dosage": "10 mg",
+        "frequency": "at night",
+        "duration": "10 days"
+      },
+      {
+        "name": "Cardionex",
+        "dosage": "20 mg",
+        "frequency": "three times daily",
+        "duration": "5 days"
+      },
+      {
+        "name": "Glimora",
+        "dosage": "25 mg",
+        "frequency": "every 8 hours",
+        "duration": "1 month"
+      },
+      {
+        "name": "Dorinex",
+        "dosage": "50 mg",
+        "frequency": "at night",
+        "duration": "1 month"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_005.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Drew Reed\nDATE: 25-01-25\n\nRX\n1. Cardionex 5 mg - once daily - 3 days\n2. Dorinex 25 mg - three times daily - 3 days",
+    "patient_name": "Drew Reed",
+    "date": "25-01-25",
+    "medicines": [
+      {
+        "name": "Cardionex",
+        "dosage": "5 mg",
+        "frequency": "once daily",
+        "duration": "3 days"
+      },
+      {
+        "name": "Dorinex",
+        "dosage": "25 mg",
+        "frequency": "three times daily",
+        "duration": "3 days"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_006.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Jordan Mason\nDATE: 10-06-24\n\nRX\n1. Cardionex 20 mg - every 8 hours - 2 weeks\n2. Bexafor 5 mg - every 8 hours - 5 days\n3. Viresta 10 mg - three times daily - 2 weeks\n4. Solveta 5 mg - at night - 5 days",
+    "patient_name": "Jordan Mason",
+    "date": "10-06-24",
+    "medicines": [
+      {
+        "name": "Cardionex",
+        "dosage": "20 mg",
+        "frequency": "every 8 hours",
+        "duration": "2 weeks"
+      },
+      {
+        "name": "Bexafor",
+        "dosage": "5 mg",
+        "frequency": "every 8 hours",
+        "duration": "5 days"
+      },
+      {
+        "name": "Viresta",
+        "dosage": "10 mg",
+        "frequency": "three times daily",
+        "duration": "2 weeks"
+      },
+      {
+        "name": "Solveta",
+        "dosage": "5 mg",
+        "frequency": "at night",
+        "duration": "5 days"
+      }
+    ],
+    "hard": true
+  },
+  {
+    "filename": "prescription_007.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Taylor Hayes\nDATE: 06-11-24\n\nRX\n1. Glimora 20 mg - twice daily - 1 month\n2. Dorinex 100 mg - twice daily - 5 days\n3. Rivacel 25 mg - at night - 1 month\n4. Alveron 5 mg - at night - 10 days",
+    "patient_name": "Taylor Hayes",
+    "date": "06-11-24",
+    "medicines": [
+      {
+        "name": "Glimora",
+        "dosage": "20 mg",
+        "frequency": "twice daily",
+        "duration": "1 month"
+      },
+      {
+        "name": "Dorinex",
+        "dosage": "100 mg",
+        "frequency": "twice daily",
+        "duration": "5 days"
+      },
+      {
+        "name": "Rivacel",
+        "dosage": "25 mg",
+        "frequency": "at night",
+        "duration": "1 month"
+      },
+      {
+        "name": "Alveron",
+        "dosage": "5 mg",
+        "frequency": "at night",
+        "duration": "10 days"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_008.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Jordan Morgan\nDATE: 16-09-26\n\nRX\n1. Noveril 5 mg - twice daily - 5 days\n2. Glimora 50 mg - at night - 2 weeks\n3. Rivacel 50 mg - three times daily - 7 days",
+    "patient_name": "Jordan Morgan",
+    "date": "16-09-26",
+    "medicines": [
+      {
+        "name": "Noveril",
+        "dosage": "5 mg",
+        "frequency": "twice daily",
+        "duration": "5 days"
+      },
+      {
+        "name": "Glimora",
+        "dosage": "50 mg",
+        "frequency": "at night",
+        "duration": "2 weeks"
+      },
+      {
+        "name": "Rivacel",
+        "dosage": "50 mg",
+        "frequency": "three times daily",
+        "duration": "7 days"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_009.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Parker Brooks\nDATE: 28-11-27\n\nRX\n1. Viresta 10 mg - every 8 hours - 1 month\n2. Alveron 5 mg - once daily - 2 weeks\n3. Cardionex 10 mg - at night - 3 days\n4. Solveta 100 mg - every 8 hours - 2 weeks",
+    "patient_name": "Parker Brooks",
+    "date": "28-11-27",
+    "medicines": [
+      {
+        "name": "Viresta",
+        "dosage": "10 mg",
+        "frequency": "every 8 hours",
+        "duration": "1 month"
+      },
+      {
+        "name": "Alveron",
+        "dosage": "5 mg",
+        "frequency": "once daily",
+        "duration": "2 weeks"
+      },
+      {
+        "name": "Cardionex",
+        "dosage": "10 mg",
+        "frequency": "at night",
+        "duration": "3 days"
+      },
+      {
+        "name": "Solveta",
+        "dosage": "100 mg",
+        "frequency": "every 8 hours",
+        "duration": "2 weeks"
+      }
+    ],
+    "hard": true
+  },
+  {
+    "filename": "prescription_010.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Taylor Morgan\nDATE: 24-07-24\n\nRX\n1. Cardionex 5 mg - at night - 10 days\n2. Rivacel 50 mg - twice daily - 10 days",
+    "patient_name": "Taylor Morgan",
+    "date": "24-07-24",
+    "medicines": [
+      {
+        "name": "Cardionex",
+        "dosage": "5 mg",
+        "frequency": "at night",
+        "duration": "10 days"
+      },
+      {
+        "name": "Rivacel",
+        "dosage": "50 mg",
+        "frequency": "twice daily",
+        "duration": "10 days"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_011.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Taylor Carter\nDATE: 23-07-26\n\nRX\n1. Noveril 10 mg - twice daily - 2 weeks",
+    "patient_name": "Taylor Carter",
+    "date": "23-07-26",
+    "medicines": [
+      {
+        "name": "Noveril",
+        "dosage": "10 mg",
+        "frequency": "twice daily",
+        "duration": "2 weeks"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_012.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Avery Parker\nDATE: 08-07-25\n\nRX\n1. Bexafor 100 mg - twice daily - 7 days\n2. Alveron 25 mg - every 8 hours - 1 month",
+    "patient_name": "Avery Parker",
+    "date": "08-07-25",
+    "medicines": [
+      {
+        "name": "Bexafor",
+        "dosage": "100 mg",
+        "frequency": "twice daily",
+        "duration": "7 days"
+      },
+      {
+        "name": "Alveron",
+        "dosage": "25 mg",
+        "frequency": "every 8 hours",
+        "duration": "1 month"
+      }
+    ],
+    "hard": true
+  },
+  {
+    "filename": "prescription_013.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Skyler Bennett\nDATE: 15-09-25\n\nRX\n1. Solveta 20 mg - three times daily - 3 days\n2. Alveron 100 mg - three times daily - 7 days\n3. Fenovar 20 mg - twice daily - 5 days",
+    "patient_name": "Skyler Bennett",
+    "date": "15-09-25",
+    "medicines": [
+      {
+        "name": "Solveta",
+        "dosage": "20 mg",
+        "frequency": "three times daily",
+        "duration": "3 days"
+      },
+      {
+        "name": "Alveron",
+        "dosage": "100 mg",
+        "frequency": "three times daily",
+        "duration": "7 days"
+      },
+      {
+        "name": "Fenovar",
+        "dosage": "20 mg",
+        "frequency": "twice daily",
+        "duration": "5 days"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_014.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Casey Harper\nDATE: 26-03-25\n\nRX\n1. Rivacel 25 mg - three times daily - 10 days\n2. Viresta 100 mg - three times daily - 2 weeks\n3. Fenovar 10 mg - three times daily - 10 days\n4. Trinova 5 mg - at night - 2 weeks",
+    "patient_name": "Casey Harper",
+    "date": "26-03-25",
+    "medicines": [
+      {
+        "name": "Rivacel",
+        "dosage": "25 mg",
+        "frequency": "three times daily",
+        "duration": "10 days"
+      },
+      {
+        "name": "Viresta",
+        "dosage": "100 mg",
+        "frequency": "three times daily",
+        "duration": "2 weeks"
+      },
+      {
+        "name": "Fenovar",
+        "dosage": "10 mg",
+        "frequency": "three times daily",
+        "duration": "10 days"
+      },
+      {
+        "name": "Trinova",
+        "dosage": "5 mg",
+        "frequency": "at night",
+        "duration": "2 weeks"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_015.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Avery Morgan\nDATE: 18-09-24\n\nRX\n1. Alveron 10 mg - twice daily - 2 weeks\n2. Fenovar 5 mg - at night - 5 days\n3. Viresta 100 mg - once daily - 1 month\n4. Noveril 25 mg - three times daily - 1 month",
+    "patient_name": "Avery Morgan",
+    "date": "18-09-24",
+    "medicines": [
+      {
+        "name": "Alveron",
+        "dosage": "10 mg",
+        "frequency": "twice daily",
+        "duration": "2 weeks"
+      },
+      {
+        "name": "Fenovar",
+        "dosage": "5 mg",
+        "frequency": "at night",
+        "duration": "5 days"
+      },
+      {
+        "name": "Viresta",
+        "dosage": "100 mg",
+        "frequency": "once daily",
+        "duration": "1 month"
+      },
+      {
+        "name": "Noveril",
+        "dosage": "25 mg",
+        "frequency": "three times daily",
+        "duration": "1 month"
+      }
+    ],
+    "hard": true
+  },
+  {
+    "filename": "prescription_016.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Jordan Reed\nDATE: 03-12-27\n\nRX\n1. Cardionex 5 mg - twice daily - 5 days",
+    "patient_name": "Jordan Reed",
+    "date": "03-12-27",
+    "medicines": [
+      {
+        "name": "Cardionex",
+        "dosage": "5 mg",
+        "frequency": "twice daily",
+        "duration": "5 days"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_017.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Quinn Mason\nDATE: 13-06-24\n\nRX\n1. Cardionex 10 mg - at night - 1 month\n2. Bexafor 10 mg - every 8 hours - 1 month\n3. Dorinex 100 mg - every 8 hours - 5 days\n4. Rivacel 10 mg - at night - 5 days",
+    "patient_name": "Quinn Mason",
+    "date": "13-06-24",
+    "medicines": [
+      {
+        "name": "Cardionex",
+        "dosage": "10 mg",
+        "frequency": "at night",
+        "duration": "1 month"
+      },
+      {
+        "name": "Bexafor",
+        "dosage": "10 mg",
+        "frequency": "every 8 hours",
+        "duration": "1 month"
+      },
+      {
+        "name": "Dorinex",
+        "dosage": "100 mg",
+        "frequency": "every 8 hours",
+        "duration": "5 days"
+      },
+      {
+        "name": "Rivacel",
+        "dosage": "10 mg",
+        "frequency": "at night",
+        "duration": "5 days"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_018.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Quinn Harper\nDATE: 05-03-24\n\nRX\n1. Cardionex 10 mg - every 8 hours - 5 days\n2. Bexafor 10 mg - three times daily - 2 weeks\n3. Elaris 20 mg - twice daily - 2 weeks",
+    "patient_name": "Quinn Harper",
+    "date": "05-03-24",
+    "medicines": [
+      {
+        "name": "Cardionex",
+        "dosage": "10 mg",
+        "frequency": "every 8 hours",
+        "duration": "5 days"
+      },
+      {
+        "name": "Bexafor",
+        "dosage": "10 mg",
+        "frequency": "three times daily",
+        "duration": "2 weeks"
+      },
+      {
+        "name": "Elaris",
+        "dosage": "20 mg",
+        "frequency": "twice daily",
+        "duration": "2 weeks"
+      }
+    ],
+    "hard": true
+  },
+  {
+    "filename": "prescription_019.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Rowan Parker\nDATE: 22-10-27\n\nRX\n1. Dorinex 50 mg - twice daily - 2 weeks\n2. Trinova 5 mg - once daily - 3 days\n3. Alveron 100 mg - twice daily - 2 weeks",
+    "patient_name": "Rowan Parker",
+    "date": "22-10-27",
+    "medicines": [
+      {
+        "name": "Dorinex",
+        "dosage": "50 mg",
+        "frequency": "twice daily",
+        "duration": "2 weeks"
+      },
+      {
+        "name": "Trinova",
+        "dosage": "5 mg",
+        "frequency": "once daily",
+        "duration": "3 days"
+      },
+      {
+        "name": "Alveron",
+        "dosage": "100 mg",
+        "frequency": "twice daily",
+        "duration": "2 weeks"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_020.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Parker Harper\nDATE: 23-05-27\n\nRX\n1. Elaris 10 mg - once daily - 1 month\n2. Solveta 100 mg - at night - 10 days\n3. Alveron 25 mg - twice daily - 2 weeks",
+    "patient_name": "Parker Harper",
+    "date": "23-05-27",
+    "medicines": [
+      {
+        "name": "Elaris",
+        "dosage": "10 mg",
+        "frequency": "once daily",
+        "duration": "1 month"
+      },
+      {
+        "name": "Solveta",
+        "dosage": "100 mg",
+        "frequency": "at night",
+        "duration": "10 days"
+      },
+      {
+        "name": "Alveron",
+        "dosage": "25 mg",
+        "frequency": "twice daily",
+        "duration": "2 weeks"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_021.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Parker Brooks\nDATE: 05-06-24\n\nRX\n1. Fenovar 50 mg - three times daily - 3 days\n2. Elaris 100 mg - three times daily - 2 weeks\n3. Solveta 25 mg - every 8 hours - 1 month\n4. Glimora 5 mg - at night - 5 days",
+    "patient_name": "Parker Brooks",
+    "date": "05-06-24",
+    "medicines": [
+      {
+        "name": "Fenovar",
+        "dosage": "50 mg",
+        "frequency": "three times daily",
+        "duration": "3 days"
+      },
+      {
+        "name": "Elaris",
+        "dosage": "100 mg",
+        "frequency": "three times daily",
+        "duration": "2 weeks"
+      },
+      {
+        "name": "Solveta",
+        "dosage": "25 mg",
+        "frequency": "every 8 hours",
+        "duration": "1 month"
+      },
+      {
+        "name": "Glimora",
+        "dosage": "5 mg",
+        "frequency": "at night",
+        "duration": "5 days"
+      }
+    ],
+    "hard": true
+  },
+  {
+    "filename": "prescription_022.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Quinn Ellis\nDATE: 12-08-26\n\nRX\n1. Trinova 10 mg - at night - 10 days\n2. Alveron 20 mg - every 8 hours - 5 days\n3. Dorinex 50 mg - once daily - 7 days\n4. Elaris 100 mg - every 8 hours - 1 month",
+    "patient_name": "Quinn Ellis",
+    "date": "12-08-26",
+    "medicines": [
+      {
+        "name": "Trinova",
+        "dosage": "10 mg",
+        "frequency": "at night",
+        "duration": "10 days"
+      },
+      {
+        "name": "Alveron",
+        "dosage": "20 mg",
+        "frequency": "every 8 hours",
+        "duration": "5 days"
+      },
+      {
+        "name": "Dorinex",
+        "dosage": "50 mg",
+        "frequency": "once daily",
+        "duration": "7 days"
+      },
+      {
+        "name": "Elaris",
+        "dosage": "100 mg",
+        "frequency": "every 8 hours",
+        "duration": "1 month"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_023.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Quinn Dalton\nDATE: 04-03-27\n\nRX\n1. Elaris 5 mg - once daily - 5 days\n2. Rivacel 10 mg - once daily - 2 weeks",
+    "patient_name": "Quinn Dalton",
+    "date": "04-03-27",
+    "medicines": [
+      {
+        "name": "Elaris",
+        "dosage": "5 mg",
+        "frequency": "once daily",
+        "duration": "5 days"
+      },
+      {
+        "name": "Rivacel",
+        "dosage": "10 mg",
+        "frequency": "once daily",
+        "duration": "2 weeks"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_024.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Cameron Harper\nDATE: 02-02-25\n\nRX\n1. Alveron 25 mg - every 8 hours - 10 days\n2. Cardionex 100 mg - three times daily - 1 month\n3. Rivacel 100 mg - at night - 1 month",
+    "patient_name": "Cameron Harper",
+    "date": "02-02-25",
+    "medicines": [
+      {
+        "name": "Alveron",
+        "dosage": "25 mg",
+        "frequency": "every 8 hours",
+        "duration": "10 days"
+      },
+      {
+        "name": "Cardionex",
+        "dosage": "100 mg",
+        "frequency": "three times daily",
+        "duration": "1 month"
+      },
+      {
+        "name": "Rivacel",
+        "dosage": "100 mg",
+        "frequency": "at night",
+        "duration": "1 month"
+      }
+    ],
+    "hard": true
+  },
+  {
+    "filename": "prescription_025.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Drew Morgan\nDATE: 25-03-26\n\nRX\n1. Bexafor 20 mg - once daily - 2 weeks\n2. Cardionex 25 mg - once daily - 10 days",
+    "patient_name": "Drew Morgan",
+    "date": "25-03-26",
+    "medicines": [
+      {
+        "name": "Bexafor",
+        "dosage": "20 mg",
+        "frequency": "once daily",
+        "duration": "2 weeks"
+      },
+      {
+        "name": "Cardionex",
+        "dosage": "25 mg",
+        "frequency": "once daily",
+        "duration": "10 days"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_026.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Skyler Foster\nDATE: 09-07-27\n\nRX\n1. Glimora 20 mg - three times daily - 10 days\n2. Alveron 10 mg - twice daily - 10 days\n3. Cardionex 100 mg - once daily - 10 days\n4. Trinova 100 mg - at night - 7 days",
+    "patient_name": "Skyler Foster",
+    "date": "09-07-27",
+    "medicines": [
+      {
+        "name": "Glimora",
+        "dosage": "20 mg",
+        "frequency": "three times daily",
+        "duration": "10 days"
+      },
+      {
+        "name": "Alveron",
+        "dosage": "10 mg",
+        "frequency": "twice daily",
+        "duration": "10 days"
+      },
+      {
+        "name": "Cardionex",
+        "dosage": "100 mg",
+        "frequency": "once daily",
+        "duration": "10 days"
+      },
+      {
+        "name": "Trinova",
+        "dosage": "100 mg",
+        "frequency": "at night",
+        "duration": "7 days"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_027.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Morgan Foster\nDATE: 23-02-27\n\nRX\n1. Solveta 10 mg - twice daily - 7 days\n2. Viresta 100 mg - once daily - 7 days",
+    "patient_name": "Morgan Foster",
+    "date": "23-02-27",
+    "medicines": [
+      {
+        "name": "Solveta",
+        "dosage": "10 mg",
+        "frequency": "twice daily",
+        "duration": "7 days"
+      },
+      {
+        "name": "Viresta",
+        "dosage": "100 mg",
+        "frequency": "once daily",
+        "duration": "7 days"
+      }
+    ],
+    "hard": true
+  },
+  {
+    "filename": "prescription_028.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Cameron Harper\nDATE: 11-08-25\n\nRX\n1. Fenovar 10 mg - twice daily - 1 month\n2. Glimora 50 mg - twice daily - 10 days",
+    "patient_name": "Cameron Harper",
+    "date": "11-08-25",
+    "medicines": [
+      {
+        "name": "Fenovar",
+        "dosage": "10 mg",
+        "frequency": "twice daily",
+        "duration": "1 month"
+      },
+      {
+        "name": "Glimora",
+        "dosage": "50 mg",
+        "frequency": "twice daily",
+        "duration": "10 days"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_029.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Morgan Morgan\nDATE: 16-03-24\n\nRX\n1. Alveron 50 mg - three times daily - 3 days\n2. Solveta 5 mg - twice daily - 2 weeks\n3. Glimora 25 mg - three times daily - 10 days",
+    "patient_name": "Morgan Morgan",
+    "date": "16-03-24",
+    "medicines": [
+      {
+        "name": "Alveron",
+        "dosage": "50 mg",
+        "frequency": "three times daily",
+        "duration": "3 days"
+      },
+      {
+        "name": "Solveta",
+        "dosage": "5 mg",
+        "frequency": "twice daily",
+        "duration": "2 weeks"
+      },
+      {
+        "name": "Glimora",
+        "dosage": "25 mg",
+        "frequency": "three times daily",
+        "duration": "10 days"
+      }
+    ],
+    "hard": false
+  },
+  {
+    "filename": "prescription_030.png",
+    "text": "SYNTHETIC PRESCRIPTION\nNAME: Cameron Hayes\nDATE: 11-01-24\n\nRX\n1. Viresta 10 mg - at night - 1 month\n2. Elaris 50 mg - every 8 hours - 10 days\n3. Bexafor 5 mg - once daily - 1 month",
+    "patient_name": "Cameron Hayes",
+    "date": "11-01-24",
+    "medicines": [
+      {
+        "name": "Viresta",
+        "dosage": "10 mg",
+        "frequency": "at night",
+        "duration": "1 month"
+      },
+      {
+        "name": "Elaris",
+        "dosage": "50 mg",
+        "frequency": "every 8 hours",
+        "duration": "10 days"
+      },
+      {
+        "name": "Bexafor",
+        "dosage": "5 mg",
+        "frequency": "once daily",
+        "duration": "1 month"
+      }
+    ],
+    "hard": true
+  }
+]
